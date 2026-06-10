@@ -1,0 +1,8 @@
+{
+  "name": "SEMILIA Bank",
+  "description": "Premium mobile banking application with real-time transfer tracking and exchange features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "692215785239",
+    "firebase_url": "https://semiliaobs-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "semiliaobs",
+    "storage_bucket": "semiliaobs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692215785239:android:1acb2e363c4165ea5af952",
+        "android_client_info": {
+          "package_name": "com.aistudio.semibank.jvkptf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAugMV0rVnKLTpwaCy8bR3Yvj0sg4xWnz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
